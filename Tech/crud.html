@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Panel de Administración</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>Gestión de Servicios</h2>
+
+  <form id="add-service-form">
+    <input type="text" id="name" placeholder="Nombre" required>
+    <input type="number" id="price" placeholder="Precio" required>
+    <input type="number" id="quantity" placeholder="Cantidad" required>
+    <input type="text" id="image" placeholder="URL Imagen">
+    <input type="text" id="description" placeholder="Descripción">
+    <label><input type="checkbox" id="promo"> En promoción</label>
+    <button type="submit">Agregar</button>
+  </form>
+
+  <div id="admin-list" class="grid"></div>
+
+  <button id="logout">Cerrar sesión</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
